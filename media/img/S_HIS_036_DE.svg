@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Produktion im Wandel</title><desc>Werkstatt; Handwerkliche Werkzeuge; Kleine Arbeitsgruppe; Fabrik; Maschinen und Energie; Organisierte Arbeitszeit; Mehr Produktion ≠ Wohlstand für alle</desc><rect width="960" height="600" fill="#ffffff"/><g font-family="Arial, sans-serif">
+<text x="480" y="52" text-anchor="middle" font-size="30" font-weight="bold" fill="#24313b">Produktion im Wandel</text>
+<path d="M48 78H912" stroke="#71838d" stroke-width="3"/>
+<rect x="50" y="128" width="410" height="300" rx="10" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="177" text-anchor="middle" font-size="25" font-weight="bold" fill="#24313b">Werkstatt</text>
+<path d="M80 198H430" stroke="#71838d" stroke-width="1.5"/>
+<text x="255" y="265" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Handwerkliche Werkzeuge</text>
+<text x="255" y="345" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Kleine Arbeitsgruppe</text>
+<rect x="500" y="128" width="410" height="300" rx="10" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="177" text-anchor="middle" font-size="25" font-weight="bold" fill="#24313b">Fabrik</text>
+<path d="M530 198H880" stroke="#71838d" stroke-width="1.5"/>
+<text x="705" y="265" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Maschinen und Energie</text>
+<text x="705" y="345" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Organisierte Arbeitszeit</text>
+<text x="480" y="535" text-anchor="middle" font-size="21" font-weight="bold" fill="#24313b">Mehr Produktion ≠ Wohlstand für alle</text>
+</g></svg>
