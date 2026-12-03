@@ -2,7 +2,7 @@
 document_id: school_history_de:quellenverzeichnis
 series_id: school_history_de:_index
 series_part: 94
-document_version: 1.0.5
+document_version: 1.0.6
 created: '2026-11-27'
 updated: '2026-12-03'
 title: Quellenverzeichnis
@@ -1593,6 +1593,12 @@ Die Liste führt die in den Lektionen verlinkten Webquellen je exakter URL einma
 [Stiftung Haus der Geschichte – Stalin-Noten](https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/deutsche-frage/stalin-noten.html)
 
 - [M12-L3](30-M12-L03.md) · sowjetischer Vorschlag, westliche Antwort und Kontroverse · Zuletzt abgerufen: 2026-11-29
+
+### Schulministerium NRW – Zentralabitur 2027 – Geschichte
+
+[Schulministerium NRW – Zentralabitur 2027 – Geschichte](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/geschichte_2027_gg.pdf)
+
+- [M18-L4](30-M18-L04.md) · S. 1–3; Aufgabenauswahl, Dauer, verbindliche Inhalte und Hinweise für das bilinguale Sachfach · Zuletzt abgerufen: 2026-12-03 · Inhaltlich geprüft: 2026-12-03
 
 ## Rückkehr zum Kurs {#S3}
 
